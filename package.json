@@ -1,8 +1,10 @@
 {
-  "name": "context-pods",
+  "name": "@iflow-mcp/contextpods",
   "version": "0.2.0",
   "description": "ContextPods - a developer tool that generates functional MCP servers from templates",
-  "private": true,
+  "bin": {
+    "contextpods": "./packages/server/bin/server.js"
+  },
   "workspaces": [
     "packages/*"
   ],
@@ -62,10 +64,10 @@
     "prettier": "^3.6.2",
     "tmp-promise": "^3.0.3",
     "turbo": "^2.5.6",
-    "typescript": "^5.9.2",
+    "typescript": "^5.9.3",
     "vitest": "^3.2.4"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.17.4"
+    "@modelcontextprotocol/sdk": "^1.23.0"
   }
 }
